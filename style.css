@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #001f3f, #0059b3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.atm-box {
+    background: #0a1f44;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 0 20px #00ccff;
+    color: white;
+}
+
+button {
+    width: 45%;
+    padding: 12px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #00ccff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00ffff;
+    box-shadow: 0 0 10px white;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 90%;
+    border-radius: 5px;
+    border: none;
+}
